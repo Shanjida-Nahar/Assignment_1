@@ -1,0 +1,71 @@
+*{
+
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+
+}
+
+
+body{
+
+background:white;
+
+}
+
+
+
+header{
+
+height:70px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:0 60px;
+
+}
+
+
+
+.logo img{
+
+width:130px;
+
+}
+
+
+
+nav a{
+
+text-decoration:none;
+
+color:#333;
+
+margin:0 15px;
+
+font-size:14px;
+
+}
+
+
+
+button{
+
+background:#2458e8;
+
+color:white;
+
+border:none;
+
+padding:14px 28px;
+
+border-radius:6px;
+
+cursor:pointer;
+
+}
