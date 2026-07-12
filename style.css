@@ -182,3 +182,57 @@ margin:15px;
 color:#666;
 
 }
+
+.pricing{
+
+padding:70px 60px;
+
+text-align:center;
+
+}
+
+.pricing-container{
+
+display:flex;
+
+justify-content:center;
+
+gap:25px;
+
+margin-top:40px;
+
+}
+
+.price-card{
+
+width:300px;
+
+padding:25px;
+
+border:1px solid #ddd;
+
+border-radius:10px;
+
+text-align:left;
+
+}
+
+.price-card li{
+
+margin:15px;
+
+}
+
+.price-card button{
+
+width:100%;
+
+}
+
+.pro{
+
+background:#102238;
+
+color:white;
+
+}
